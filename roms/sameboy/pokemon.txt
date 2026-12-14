@@ -1,0 +1,27 @@
+Game: Pokémon Crystal (Game Boy Color)
+
+Emulator: SameBoy
+
+1. PP Refund
+
+- Viewer Trigger: Chat command !pprefund or 30 channel points
+
+- In-Game Result: Every move used by the player's active Pokémon gets its PP fully restored, letting the player keep spamming high-damage moves without visiting a Pokémon Center or buying PP Ups.
+
+- Conditions & Cooldowns: Works only while a battle is active and the active Pokémon is not affected by a status that prevents moves. Does not work on the title screen, in menus or outside battle. Cooldown of 90 seconds.
+
+2. Roamer Distraction
+
+- Viewer Trigger: Crowd Control button "Roamer Call" (75 coins)
+
+- In-Game Result: Forces the currently active Roamer (Articuno, Zapdos or Moltres depending on the in-game clock) to appear on the current route as a guaranteed static encounter, giving the player a rare catch opportunity they would normally have to hunt for.
+
+- Conditions & Cooldowns: Works only in the overworld on routes or cave floors where Roamer encounters are possible. Does not work in towns, buildings, safaris or during an existing battle. Cooldown of 5 minutes.
+
+3. Prize Money Rain
+
+- Viewer Trigger: Channel point redeem "Donation Drive" (200 points)
+
+- In-Game Result: Instantly deposits 5,000 Poké Dollars into the player's wallet, enough to buy a few rare TMs or cosmetics in the department store without grinding the Day Care or win-streak bonuses.
+
+- Conditions & Cooldowns: Works only in the overworld when the player is not in a battle, menu or event cutscene. Does not stack with an existing prize-money bonus event. Cooldown of 10 minutes.
