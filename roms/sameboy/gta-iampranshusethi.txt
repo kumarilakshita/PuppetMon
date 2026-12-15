@@ -1,0 +1,53 @@
+Game: Grand Theft Auto (Game Boy Color)
+Emulator: SameBoy
+Proposed by: iampranshusethi
+
+Five stream effects for the top-down GBC GTA. They don't overlap with the effects
+already in gta.txt (max wanted, exploding vehicle, armed NPCs). Each changes one
+thing the game already has (cars, pedestrians, police, wanted level, cash), so
+viewers can see straight away what they did.
+
+------------------------------------------------------------
+Effect 1: FLAT TYRE
+Viewer Trigger: !flat
+In-Game Result: The car the player is driving gets a flat. Top speed drops by
+  half and the car pulls to one side until the player gets out and takes a
+  different car.
+Conditions: Only while the player is driving. Not during a timed mission
+  countdown's last 20 seconds.
+Cooldown: 3 minutes global.
+
+------------------------------------------------------------
+Effect 2: FAN CLUB
+Viewer Trigger: !fans
+In-Game Result: Every pedestrian on screen turns and runs toward the player for
+  15 seconds, crowding the street and blocking the car.
+Conditions: Overworld only, not inside a mission cutscene or while the player
+  is on foot inside a building area.
+Cooldown: 4 minutes global.
+
+------------------------------------------------------------
+Effect 3: AMNESTY
+Viewer Trigger: !amnesty
+In-Game Result: The wanted level drops by 2 levels and the chasing police cars
+  lose track of the player. The one helpful effect, so chat can save a run.
+Conditions: Only when the player has a wanted level of 2 or more.
+Cooldown: 6 minutes global, 1 use per viewer per 20 minutes.
+
+------------------------------------------------------------
+Effect 4: CASH LEAK
+Viewer Trigger: !leak
+In-Game Result: For 20 seconds the player drops $50 for every second spent
+  standing still, and the money appears on the ground for pedestrians to "pick
+  up". Keep moving to stop the leak.
+Conditions: Only if the player has at least $1,000. Never takes the score below
+  the amount needed for the current mission target.
+Cooldown: 5 minutes global.
+
+------------------------------------------------------------
+Effect 5: WRONG SIDE OF THE ROAD
+Viewer Trigger: !reverse
+In-Game Result: Steering left and right is swapped for 20 seconds. A small
+  arrow icon in the corner counts down the time left.
+Conditions: Only while driving. Not stackable with itself or with !flat.
+Cooldown: 3 minutes global, 5 minutes per viewer.

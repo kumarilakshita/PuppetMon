@@ -1,0 +1,32 @@
+# PuppetMon Stream Chaos Proposal
+Game: Tetris (Game Boy)
+Emulator: SameBoy
+Proposed by: Adhyayan Ghosh (@adhyayanghosh1234-art)
+
+============================================================
+Effect 1: Oops, All Z-Pieces!
+============================================================
+- Viewer Trigger: Chat command `!zstorm` or clicking the "Z-Storm" stream overlay button.
+- In-Game Result: Overrides the piece generator queue so the next 5 falling tetrominoes are strictly Z-pieces, forcing the streamer to scramble their stack geometry.
+- Conditions & Cooldowns: Allowed only during active gameplay (disabled on title screen, game-type selection menu, and game-over screen). Global cooldown of 90 seconds; per-viewer cooldown of 5 minutes.
+
+============================================================
+Effect 2: Gravity Hyperdrive
+============================================================
+- Viewer Trigger: Chat command `!fastdrop` or redeeming the "Turbo Gravity" channel point reward.
+- In-Game Result: Temporarily jumps the drop speed to Level 19 gravity for 10 seconds before restoring the streamer's current level speed.
+- Conditions & Cooldowns: Allowed only during active gameplay when current level is below 15 and stack height is below row 14 (prevents unavoidable instant top-outs). Global cooldown of 120 seconds.
+
+============================================================
+Effect 3: Blindfold Next-Box
+============================================================
+- Viewer Trigger: Chat command `!blindnext` or clicking the "Hide Next Piece" interaction widget.
+- In-Game Result: Hides the "NEXT" piece preview window on the HUD for 20 seconds, forcing the streamer to place pieces reactively without lookahead.
+- Conditions & Cooldowns: Allowed anytime during active gameplay in Marathon or B-Type modes; disabled when paused. Global cooldown of 60 seconds; cannot stack while already active.
+
+============================================================
+Effect 4: Mercy Line Clear (Save the Run!)
+============================================================
+- Viewer Trigger: Chat command `!mercy` or community hype-meter reaching 100% votes within 10 seconds.
+- In-Game Result: Instantly clears the bottom-most row of blocks on the board without awarding points, giving the streamer breathing room to recover from a near top-out.
+- Conditions & Cooldowns: Allowed only when at least one block occupies row 15 or higher (danger zone) and the game is not paused. Global cooldown of 180 seconds; limited to 2 uses per game session.

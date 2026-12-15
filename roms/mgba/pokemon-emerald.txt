@@ -1,0 +1,38 @@
+Game: Pokemon Emerald
+Emulator: mGBA
+Contributor: thenix09
+
+1. Emergency Heal
+
+Viewer Trigger: !heal
+In-Game Result: Restores 50% of the active Pokemon's maximum HP without exceeding its maximum HP.
+Conditions: Only during battle when the active Pokemon has not fainted.
+Cooldown: 60 seconds.
+
+2. Poison Panic
+
+Viewer Trigger: !poison
+In-Game Result: Poisons the active Pokemon, causing gradual HP loss.
+Conditions: Only during battle when the Pokemon can be poisoned and has no existing status condition.
+Cooldown: 90 seconds.
+
+3. Reverse Controls
+
+Viewer Trigger: !reverse
+In-Game Result: Reverses the directional movement controls for 10 seconds.
+Conditions: Only during overworld movement, outside menus and cutscenes.
+Cooldown: 60 seconds.
+
+4. Surprise Encounter
+
+Viewer Trigger: !encounter
+In-Game Result: Triggers a wild Pokemon encounter using the current area's encounter table.
+Conditions: Only in areas where wild encounters are normally possible and outside existing battles.
+Cooldown: 120 seconds.
+
+5. Lucky Wallet
+
+Viewer Trigger: !money
+In-Game Result: Adds 500 PokeDollars to the player's current money without exceeding the game's money limit.
+Conditions: Only during normal overworld gameplay.
+Cooldown: 180 seconds.

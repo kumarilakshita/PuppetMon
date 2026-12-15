@@ -1,0 +1,23 @@
+1. Cucco Swarm
+Viewer Trigger: !!/cucco
+In-Game Result: Immediately spawns a swarm of invincible, angry Cuccos that dive-bomb the player from all sides of the screen for 10 seconds, dealing half a heart per hit.
+Conditions & Cooldowns: Only allowed on the Overworld (disabled inside dungeons, houses, menus, and cutscenes). 
+Global cooldown:  2 minutes
+
+2. Divine Blessing
+Viewer Trigger: !!/bless
+In-Game Result: drops a Heart Container refill / 20 Rupees right in front of the player.
+Conditions & Cooldowns: Allowed during active gameplay.
+Global cooldown: 10 minutes
+
+3. Butterfingers
+Viewer Trigger: !!/swap
+In-Game Result: Randomly swaps the player's currently equipped A and B button items with two other random items from his inventory (e.g., replacing his Sword with the Magic Powder or Shovel mid-fight).
+Conditions & Cooldowns: Only allowed during active gameplay when Link has at least 3 items in his inventory (disabled on title screen, pause menu, or dialogue boxes). 
+Global cooldown: 60 seconds
+
+4. Pegasus Boots
+Viewer Trigger: !!/wee
+In-Game Result: Locks the player into a continuous Pegasus Boots dash in whichever direction he is currently facing for 5 seconds, causing him to bonk into walls, trees, or straight into dungeon pits unless he steers last-second.
+Conditions & Cooldowns: Only allowed during active Overworld or Dungeon movement (disabled in shops, houses, menus, and dialogue)
+Global cooldown: 5 minutes

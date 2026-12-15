@@ -1,0 +1,53 @@
+Game: Wario Land: Super Mario Land 3  
+Emulator: SameBoy
+
+1. Helmet Roulette
+
+Viewer Trigger: The viewer selects "Helmet Roulette" in Crowd Control.
+
+In-Game Result: Wario randomly changes into Bull, Jet, or Dragon Wario. He cannot get the same form he is currently using.
+
+Conditions & Cooldown: Wario must be standing on safe ground with enough space to change his form. This effect cannot be used during boss fights or in areas where a specific helmet is needed.
+
+Cooldown: 60 seconds.
+
+2. Greed Tax
+
+Viewer Trigger: The viewer selects "Greed Tax" in Crowd Control.
+
+In-Game Result: Wario loses half of the coins he has collected in the current level, rounded down. His previously saved coins and collected treasures are not affected.
+
+Conditions & Cooldown: Wario must have at least two coins. This effect cannot be used near doors that require coins, at the end of a level, or in areas where coins are needed to move forward.
+
+Cooldown: 90 seconds.
+
+3. Broken Shoulder
+
+Viewer Trigger: The viewer selects "Broken Shoulder" in Crowd Control.
+
+In-Game Result: Wario cannot start a shoulder charge for eight seconds. However, he can still walk and jump normally.
+
+Conditions & Cooldown: Wario must be on safe ground and in a form that supports shoulder charging. This effect cannot be used during boss fights or in areas where shoulder charging is required to progress.
+
+Cooldown: 60 seconds.
+
+4. Treasure Donation
+
+Viewer Trigger: The viewer selects "Treasure Donation" in Crowd Control.
+
+In-Game Result: Wario receives up to 20 extra coins in the current level without exceeding the game's coin limit.
+
+Conditions & Cooldown: This effect can only be used during normal gameplay when there is room for more coins. It cannot be used during bonus games, end-of-level sequences, or score-counting screens.
+
+Cooldown: 90 seconds.
+
+General Rules
+
+- All viewers share the same cooldown for each effect.
+- The cooldown starts only when an effect is successfully activated.
+- Viewers should not be charged if an effect cannot be activated.
+- Temporary restrictions cannot stack and should end when Wario dies, changes levels, or the game resets.
+- Effects cannot be activated during menus, pause screens, or automatic game transitions.
+- Saved game progress and previously collected treasures should remain unchanged.
+
+This file only contains proposed game effects. No actual implementation, ROM files, save files, or game assets are included.

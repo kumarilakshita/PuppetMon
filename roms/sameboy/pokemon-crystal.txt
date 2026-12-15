@@ -1,0 +1,25 @@
+Game: Pokemon Crystal Version (2000, Game Boy Color)
+Emulator: SameBoy
+
+Crowd Control Stream-Effect Proposals
+--------------------------------------
+
+1. Effect: Surprise Wild Ambush
+- Viewer Trigger: Chat command `!ambush` or channel-point redemption (200 pts)
+- In-Game Result: Immediately triggers a wild Pokemon encounter matching the current route's encounter table, even if the streamer is standing on a safe tile or using Repel.
+- Conditions & Cooldowns: Active only during overworld movement on routes, caves, or surfable water (disabled inside buildings, Poke Centers, gyms, menus, cutscenes, and active battles). Global cooldown: 60 seconds.
+
+2. Effect: Metronome Scramble
+- Viewer Trigger: Chat command `!metronome` or bit cheer (75 bits)
+- In-Game Result: Overrides the player's selected move on the current turn and forces the active Pokemon to execute a random move from the full Gen 2 move pool (identical to Metronome behavior).
+- Conditions & Cooldowns: Active only during battle while the player is on the Fight/Move selection menu (disabled during Trainer intro animations, capture throws, and wild flee turns). Global cooldown: 45 seconds; cannot trigger twice on the same turn.
+
+3. Effect: Confuse Ray Curse
+- Viewer Trigger: Chat command `!confuse` or channel-point redemption (250 pts)
+- In-Game Result: Inflicts the Confusion status condition (2–4 turns) on the streamer's active lead Pokemon mid-battle with the standard confusion animation and sound cue.
+- Conditions & Cooldowns: Active only during active battles when the player's lead Pokemon is not already confused or fainted (disabled on overworld, title screen, and PC box menus). Global cooldown: 90 seconds.
+
+4. Effect: Nurse Joy's Blessing (Emergency Full Restore)
+- Viewer Trigger: Chat command `!joyheal` or channel-point redemption (400 pts)
+- In-Game Result: Restores the streamer's active lead Pokemon to 100% max HP and cures any primary status condition (Poison, Burn, Paralysis, Sleep, or Freeze), allowing chat to save a clutch Nuzlocke or boss fight.
+- Conditions & Cooldowns: Active only during battle while the lead Pokemon is below 50% HP and not fainted (disabled outside battle and when lead HP is at or above 50%). Global cooldown: 120 seconds.

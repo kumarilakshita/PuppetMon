@@ -1,0 +1,90 @@
+﻿Game: Pokemon Yellow (Game Boy)
+
+Emulator: SameBoy
+
+Proposal: Viewer Interactive Stream Effects
+
+1. Party Shuffle
+
+Viewer Trigger: Chat command !shuffle
+
+In-Game Result:
+Randomly rearranges the order of Pokemon in the player's current party. All Pokemon retain their original HP, moves, experience, levels, and status conditions. The new party order determines which Pokemon is placed first.
+
+Conditions & Cooldowns:
+- Requires at least two Pokemon in the party.
+- Only works in the overworld.
+- Cannot activate during battles, menus, dialogue, or scripted sequences.
+- Global cooldown: 120 seconds.
+- Per-viewer cooldown: 300 seconds.
+- Only one shuffle can be processed at a time.
+
+Restrictions & Edge Cases:
+- Does not add, remove, or modify any Pokemon.
+- Does not affect Pokemon stored in the PC.
+- If the party has fewer than two Pokemon, the command is rejected.
+- If the requested shuffle produces the same order, another arrangement should be attempted.
+- The effect must not interrupt another active effect.
+
+2. Rare Encounter
+
+Viewer Trigger: Chat command !rare
+
+In-Game Result:
+Triggers a wild encounter with a randomly selected rare Pokemon that is valid for the player's current location. The Pokemon's level must be within the area's valid encounter range. The encounter follows normal Pokemon Yellow battle mechanics.
+
+Conditions & Cooldowns:
+- Only works in locations where wild Pokemon encounters are normally possible.
+- Cannot activate during trainer battles, other battles, menus, dialogue, or scripted sequences.
+- Global cooldown: 180 seconds.
+- Per-viewer cooldown: 300 seconds.
+- Only one encounter can be active or queued at a time.
+
+Restrictions & Edge Cases:
+- The selected Pokemon must be obtainable in the current location.
+- Must not generate invalid, unavailable, or event-only Pokemon.
+- Does not interrupt an existing battle or encounter.
+- If the current location does not support wild encounters, the command is rejected.
+- If no eligible rare Pokemon is available, the command is rejected.
+- The effect must not directly modify the player's party, inventory, or save data.
+
+3. Forced Switch
+
+Viewer Trigger: Chat command !switch
+
+In-Game Result:
+Randomly selects another eligible Pokemon from the player's party and forces the player to switch to it during a wild Pokemon battle. The replacement Pokemon retains its existing HP, moves, and status conditions. Normal switching mechanics apply.
+
+Conditions & Cooldowns:
+- Only works during wild Pokemon battles.
+- Requires at least one other conscious Pokemon in the party.
+- Cannot activate during trainer battles or outside battles.
+- Global cooldown: 90 seconds.
+- Per-viewer cooldown: 180 seconds.
+- Only one forced switch can be applied per turn.
+
+Restrictions & Edge Cases:
+- Cannot select the currently active or a fainted Pokemon.
+- Cannot interrupt an ongoing move, animation, or switching sequence.
+- If no other conscious Pokemon is available, the command is rejected.
+- If the battle is ending or a battle transition is in progress, the command is rejected.
+- The effect must not interfere with normal battle mechanics.
+
+General Safety Rules
+
+- All viewer commands must be validated before execution.
+- Invalid commands must return a clear rejection message.
+- Global and per-viewer cooldowns must be enforced independently.
+- Effects must not interrupt menus, dialogue, animations, or scripted sequences.
+- Simultaneous requests must be processed sequentially.
+- The system must avoid invalid game-state changes and save corruption.
+- Every effect execution should be logged with the viewer username, command, timestamp, and result.
+
+Summary
+
+| Effect | Command | Gameplay Impact |
+| Party Shuffle | !shuffle | Randomizes party order |
+| Rare Encounter | !rare | Triggers a valid rare wild Pokemon encounter |
+| Forced Switch | !switch | Forces a random eligible party switch during a wild battle |
+
+These effects combine exploration, party management, and battle unpredictability while allowing viewers to influence the stream without unnecessarily disrupting the original Pokemon Yellow gameplay.

@@ -1,0 +1,87 @@
+Game:     James Bond 007 (1998, Game Boy)
+Emulator: SameBoy
+Author:   @tejasv01
+
+General rule: effects never fire on the title screen, in pause or
+inventory menus, or during dialogue. If an effect can't run, it is
+refunded instead of lost. A 10-second gap applies between any two
+effects, so chat can't stack them in the same moment. For timed
+effects, the cooldown starts when the effect ends.
+
+
+
+
+
+EFFECT 1: Gun Jam
+
+Viewer Trigger:
+  A viewer types !jam in chat or presses the "Gun Jam" button in the
+  Crowd Control panel.
+
+In-Game Result:
+  Bond's weapon jams and his ammo drops to zero. The streamer has to
+  fight unarmed or hunt for spare ammo.
+
+Conditions & Cooldowns:
+  - Only during active gameplay, and only if Bond has ammo to lose.
+  - Cannot trigger while The Best Spy in the World is active.
+  - Cooldown: 3.5 minutes. Gun Jam and Misfire share a lockout, so
+    using Gun Jam also blocks Misfire for 3.5 minutes.
+
+
+
+
+
+EFFECT 2: The Best Spy in the World
+
+Viewer Trigger:
+  A viewer types !bestspy in chat or presses the "The Best Spy in the
+  World" button in the Crowd Control panel.
+
+In-Game Result:
+  For 20 seconds Bond is at his peak: ammo is unlimited and he deals
+  extra damage, so the streamer can clear a tough fight with ease.
+
+Conditions & Cooldowns:
+  - Only during active gameplay.
+  - Cannot stack with itself or overlap with Vertigo.
+  - Cooldown: 4 minutes (starts when the effect ends).
+
+
+
+
+
+EFFECT 3: Vertigo (Inverted Controls)
+
+Viewer Trigger:
+  A viewer types !vertigo in chat or presses the "Vertigo"
+  button in the Crowd Control panel.
+
+In-Game Result:
+  Bond's D-pad is inverted for 15 seconds: Up moves Down and Left
+  moves Right.
+
+Conditions & Cooldowns:
+  - Only during active exploration or combat.
+  - Cannot stack with itself or overlap with The Best Spy in the World.
+  - Cooldown: 2.5 minutes (starts when the effect ends).
+
+
+
+
+
+EFFECT 4: Gun Jam+ (Misfire)
+
+Viewer Trigger:
+  A viewer types !misfire in chat or presses the "Misfire" button in
+  the Crowd Control panel.
+
+In-Game Result:
+  Bond's weapon jams and his ammo drops to zero, even while The Best
+  Spy in the World is active. The buff keeps running, but he has to
+  fight without a loaded gun.
+
+Conditions & Cooldowns:
+  - Only while The Best Spy in the World is active.
+  - Cooldown: 7 minutes. Gun Jam and Misfire share a lockout, so
+    using Misfire also blocks Gun Jam for 7 minutes.

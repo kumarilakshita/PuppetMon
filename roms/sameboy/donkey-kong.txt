@@ -1,0 +1,51 @@
+Game: Donkey Kong (1994, Game Boy)
+Emulator: SameBoy
+Author: AKIB2005
+
+Note: Design-only Crowd Control proposal (not yet implemented or tested). Specific thresholds, state checks, and SameBoy memory/input hooks below are proposed implementation assumptions to be confirmed during development.
+
+=== Global Safety & Conflict Rules ===
+- Frame-Boundary Application: Proposed effects apply at safe SameBoy frame boundaries and target temporary runtime state only, leaving ROM and persistent save data untouched.
+- Blocked Screens: Effects are disabled on the title screen, file select, World Map, cutscenes, pause menus, bonus mini-games, stage-clear tallies, and Game Over screens.
+- Clean Rollback: Any temporary physics, spawn, or input override reverts automatically on timer expiry, life loss, or stage transition so nothing carries into the next stage.
+- Mutual Exclusion: Timed modifiers (Barrel Frenzy, Jump Boost, and Reverse Rush) are mutually exclusive and cannot overlap or re-trigger while any one of them is active.
+
+=== Effect 1: Barrel Frenzy ===
+- Viewer Trigger: Chat command `!barrels` or 250 Channel Points
+- Gameplay Result: Temporarily increases Donkey Kong's barrel-throw rate and adds extra rolling or falling barrels along active girder lanes and boss platforms, raising hazard pressure without exceeding a safe active enemy/barrel limit.
+- Activation Conditions: Allowed only during playable stages with Donkey Kong or active barrel spawners while Mario is alive and unpaused; disabled on puzzle-only key-and-door stages without barrel hazards, and skipped if the stage's active object limit is nearly full (proposed safety check).
+- Duration: 15 seconds (reverts to default throw cadence on expiry, life loss, or stage clear).
+- Cooldown: 90 seconds global cooldown; 3 minutes per-viewer cooldown.
+- Edge Cases: Mutually exclusive with Jump Boost, Reverse Rush, and any already-active Barrel Frenzy so timed modifiers never overlap. Proposed spawn rules prevent extra barrels from appearing on Mario's position or directly over an occupied ladder exit, and cancel remaining spawns immediately if the stage ends.
+
+=== Effect 2: Jump Boost ===
+- Viewer Trigger: Chat command `!jumpboost` or 200 Channel Points
+- Gameplay Result: Temporarily boosts Mario's jump and handstand-jump height (proposed ~25% upward boost), making it easier to clear wide gaps and high girders while keeping ladder climbing and fall-damage behavior normal.
+- Activation Conditions: Allowed during active stage gameplay while Mario is controllable on ground, jumping, or in a handstand; disabled while climbing ladders, during throw animations, or on any non-gameplay screen.
+- Duration: 20 seconds (restores default jump physics on expiry, life loss, or stage exit).
+- Cooldown: 75 seconds global cooldown; 3 minutes per-viewer cooldown.
+- Edge Cases: Mutually exclusive with Barrel Frenzy, Reverse Rush, and any already-active Jump Boost. Proposed physics clamps keep ceiling and top-of-screen collisions intact so higher jumps cannot clip out of bounds, and triggering mid-air applies from Mario's next jump rather than altering an in-progress arc.
+
+=== Effect 3: Time Thief ===
+- Viewer Trigger: Chat command `!timethief` or 300 Channel Points
+- Gameplay Result: Immediately subtracts 20 seconds from the current stage's countdown timer (for example, dropping `100` to `80`), turning a calm puzzle or boss fight into a sudden rush to the key, door, or finish.
+- Activation Conditions: Allowed only during active play on timed stages when more than 35 seconds remain (proposed minimum threshold); disabled on timerless screens, during stage-clear score tallies, and at or below 35 seconds remaining.
+- Duration: Instantaneous (single timer deduction applied at a safe frame boundary; resets normally on retry or next stage).
+- Cooldown: 120 seconds global cooldown; 5 minutes per-viewer cooldown.
+- Edge Cases: Assumes a proposed floor of at least 15 seconds remaining after subtraction so a viewer trigger cannot cause an unavoidable instant timeout. Also prevents back-to-back triggers on the same stage attempt once the clock is under 40 seconds, and never touches paused or bonus-tally timers.
+
+=== Effect 4: Second Chance ===
+- Viewer Trigger: Chat command `!secondchance` or 350 Channel Points
+- Gameplay Result: Grants Mario +1 extra life during active play, or—if triggered within a short post-death retry window before Game Over commits—restores 1 life so the streamer can retry the stage instead of losing the run.
+- Activation Conditions: Allowed during playable stages or the immediate life-loss retry transition when Mario's session lives are below the game's display cap (assumed 99 max under proposed tracking); disabled on the title screen, file select, World Map, and bonus mini-games.
+- Duration: Instantaneous (updates only the active session life count without modifying saved world unlocks or clear records).
+- Cooldown: 180 seconds global cooldown; 5 minutes per-viewer cooldown (proposed cap of 2 triggers per stage attempt).
+- Edge Cases: Clamped below the assumed two-digit life cap to avoid counter overflow. If triggered during the death transition, the proposed implementation ensures at least 1 life remains before retry rather than underflowing, and blocks activation once a Game Over screen has already committed.
+
+=== Effect 5: Reverse Rush ===
+- Viewer Trigger: Chat command `!reverse` or 250 Channel Points
+- Gameplay Result: Swaps Left and Right movement inputs for the duration, reversing Mario's horizontal movement and facing direction while leaving Up/Down (ladders and handstand) and A/B (jump and pick up) unchanged.
+- Activation Conditions: Allowed only during active stage gameplay while Mario has direct control; disabled during pause menus, World Map navigation, file select, cutscenes, and bonus mini-games so viewers cannot misdirect menu selections.
+- Duration: 12 seconds (restores standard Left/Right input mapping on expiry, pause, life loss, or stage transition).
+- Cooldown: 90 seconds global cooldown; 4 minutes per-viewer cooldown.
+- Edge Cases: Mutually exclusive with Barrel Frenzy, Jump Boost, and any already-active Reverse Rush. Pausing mid-effect suspends inversion immediately so menu controls stay normal, and held horizontal inputs are cleanly re-evaluated at start and expiry (via proposed SameBoy input-hook handling) so Mario never gets stuck moving in one direction.

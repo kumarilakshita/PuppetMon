@@ -1,0 +1,38 @@
+Game: Super Mario Land (1989)
+Platform: Game Boy
+Emulator: SameBoy
+Proposed by: Aditya (@NotAditya01)
+
+Effect 1: Instant mushroom
+
+Viewer Trigger: !mushroom in chat, or the mushroom button on the stream overlay.
+
+In-Game Result: Mario gets the power-up right away instead of having to find it in a block. Small Mario turns Big, and Big Mario turns into Fire Mario. If he is already Fire Mario, nothing changes, so that one would basically be a wasted redemption.
+
+Conditions & Cooldowns: Only during a level. Turn it off at the title screen, between areas, and while Mario is going through a pipe. Global cooldown of 90 seconds, so chat cannot top him back up after every single hit.
+
+Effect 2: Wallet tax
+
+Viewer Trigger: !wallet
+
+In-Game Result: Mario loses 25 coins on the spot. If his coin count is already below 25, the effect does nothing and chat just gets told he was broke already. I like this one because in this game coins actually matter, 100 of them gets you an extra life, so losing 25 right before a boss hurts in a real way.
+
+Conditions & Cooldowns: Only works when Mario has at least 25 coins. Not during the between-level tally screens. 60 second cooldown.
+
+Effect 3: Tiny Mario curse
+
+Viewer Trigger: !tiny
+
+In-Game Result: Big or Fire Mario shrinks back to Small Mario for 15 seconds. After that he goes back to the form he had before, unless he takes a hit while tiny. If he does get hit while tiny, he stays small. That recovery rule is the part that would make chat time it badly on purpose.
+
+Conditions & Cooldowns: Only does anything if Mario is Big or Fire to begin with. Keep it out of boss fights and out of the submarine and balloon sections, since Mario is not even on foot in those. Cannot be used while the star effect below is running. 2 minute cooldown.
+
+Effect 4: Star Mario
+
+Viewer Trigger: !star
+
+In-Game Result: Mario turns invincible for about 8 seconds and runs straight through enemies. Touching one while the star is active beats it, same as usual.
+
+Conditions & Cooldowns: Regular levels only, not boss rooms. It does not stack with itself, and it does not make Small Mario grow. 2 minute cooldown.
+
+These are just proposals for now, nothing here is built into PuppetMon yet. Text only, no ROMs or save files attached.

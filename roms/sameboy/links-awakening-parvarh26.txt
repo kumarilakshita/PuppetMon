@@ -1,0 +1,31 @@
+Game: The Legend of Zelda: Link's Awakening DX (Game Boy Color, 1998)
+Emulator: SameBoy
+
+====================================================================
+CROWD CONTROL PROPOSAL: LINK'S AWAKENING DX (SAMEBOY)
+====================================================================
+
+1. Cucco Swarm Ambush (Triggered Chickens!)
+- Viewer Trigger: Chat command `!cucco` or Channel Point Redemption (250 pts)
+- In-Game Result: Spawns a flock of hostile, invulnerable Cuccos around Link on the current overworld screen that dive toward him for 10 seconds, forcing frantic dodging across tiles.
+- Conditions & Cooldowns: Active only on non-water overworld screens outside boss rooms, dungeons, shops, and dialogue boxes. Automatically ends on screen transition. Global cooldown: 90 seconds; per-user cooldown: 3 minutes.
+
+2. Reverse Wind Fish Curse (Invert D-Pad Controls)
+- Viewer Trigger: Chat command `!invert` or Bit Cheer (150 bits)
+- In-Game Result: Remaps SameBoy directional joypad inputs (Up <-> Down and Left <-> Right) for 12 seconds while displaying a subtle status banner so viewers can watch Link navigate dungeons backwards.
+- Conditions & Cooldowns: Active only during live overworld or dungeon gameplay; disabled during menus, inventory screens, title screens, and boss death cutscenes. Global cooldown: 2 minutes.
+
+3. Guardian Acorn Overdrive (Instant Damage Reduction)
+- Viewer Trigger: Channel Point Redemption (300 pts) or Sub Gift trigger
+- In-Game Result: Grants the Guardian Acorn defense aura (halving incoming damage and playing the power-up chime) for 25 seconds to rescue the streamer during a tough dungeon gauntlet.
+- Conditions & Cooldowns: Disabled if Guardian Acorn or Piece of Power music/buff is already active, or during credits/title screens. Global cooldown: 2 minutes 30 seconds.
+
+4. Pegasus Slip-Shoes (Ice Floor Physics Everywhere)
+- Viewer Trigger: Chat command `!ice` or Chat Poll trigger
+- In-Game Result: Applies low-friction momentum to Link's movement vector for 15 seconds so he slides extra tiles after releasing the D-Pad, turning routine trap rooms into high-stakes platforming.
+- Conditions & Cooldowns: Active during overworld and dungeon floor movement; disabled during 2D side-scrolling cellar segments, swimming, and feather-jump mid-air frames. Global cooldown: 75 seconds.
+
+5. Heart Container Roulette (1/4 Heart Clutch)
+- Viewer Trigger: High-tier Bit Cheer (500 bits) or Hype Train trigger
+- In-Game Result: Drops Link's current HP down to 1/4 heart (triggers the low-health beep!) and spawns 1 recovery Heart pickup three tiles away—maximum tension without instant death.
+- Conditions & Cooldowns: Requires Link to currently have at least 2 full hearts and not have Secret Medicine equipped; disabled inside boss arenas. Global cooldown: 4 minutes.

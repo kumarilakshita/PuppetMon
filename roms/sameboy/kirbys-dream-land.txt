@@ -1,0 +1,46 @@
+Game: Kirby's Dream Land (1992)
+Platform: Game Boy
+Emulator: SameBoy
+Contributor: aman13-oss
+
+Effect 1: Sweet Recovery
+
+Viewer Trigger: !heal
+
+In-Game Result: Kirby immediately recovers 2 HP without exceeding his maximum health.
+
+Conditions: Kirby must be alive and have less than maximum health. The effect cannot activate during death animations, menus or stage transitions.
+
+Duration: Instant.
+
+Cooldown: 60 seconds.
+
+Effect 2: Grounded Kirby
+
+Viewer Trigger: !ground
+
+In-Game Result: Kirby temporarily loses the ability to fly, making enemy encounters and platforming more challenging.
+
+Conditions: Kirby must be safely on the ground. The effect cannot activate during mandatory flying sections or stage transitions. Normal flying ability returns when the effect expires.
+
+Duration: 5 seconds.
+
+Cooldown: 60 seconds.
+
+Effect 3: Turbo Kirby
+
+Viewer Trigger: !turbo
+
+In-Game Result: Kirby's horizontal movement speed increases by 25%, allowing him to move faster through the stage.
+
+Conditions: Kirby must be in a normal movement state. Jump height and attack speed remain unchanged. The effect cannot stack, and normal movement speed returns when it expires.
+
+Duration: 10 seconds.
+
+Cooldown: 60 seconds.
+
+General Safety Conditions
+
+All effects require host approval and should be applied at safe emulator frame boundaries. Effects must not corrupt game saves or permanently modify gameplay state.
+
+These are proposed gameplay effects and have not yet been implemented or tested in the emulator.

@@ -1,0 +1,18 @@
+Game: Wario Land: Super Mario Land 3 (Game Boy, 1994)
+Emulator: SameBoy
+Proposed by: @nitishgautam48
+
+1. Hat Swap
+- Viewer trigger: A viewer types !hat bull, !hat jet, !hat dragon, or !hat small in chat.
+- In-game result: Immediately overwrites Wario's current power-up state in memory—for example, stripping Bull Wario down to Small Wario mid-jump, or forcing Jet Wario's horizontal flight speed right before a ledge.
+- Conditions and cooldown: Only allowed while Wario is active inside a playable stage (disabled on the Kitchen Island overworld map, mini-game rooms, pause screens, and goal-door transitions). Blocked if Wario already has the requested hat. 45-second global cooldown after any swap.
+
+2. Coin Tax
+- Viewer trigger: At least 5 unique viewers type !tax in chat within a 10-second window.
+- In-game result: Subtracts 50 coins from Wario's current stage coin counter (clamped at 0 so the value cannot underflow). If this drops him below 10 coins, he loses the ability to throw 10-coin projectiles to stun enemies until he collects more.
+- Conditions and cooldown: Only allowed during active stage gameplay while Wario holds at least 10 coins; disabled during the end-of-stage coin tally and treasure room screens. 90-second global cooldown once triggered.
+
+3. Clock Tamper
+- Viewer trigger: A viewer clicks the "Clock Tamper" button on the stream overlay.
+- In-game result: If the stage timer is above 100, drops it straight to 099 and triggers the sped-up hurry-up music tempo. If the timer is already at or below 100, adds 120 seconds back onto the clock.
+- Conditions and cooldown: Only allowed in stages where the timer is actively counting down (disabled inside boss arenas where the clock freezes, map screens, and cutscenes). 3-minute global cooldown, capped at two uses per stage.

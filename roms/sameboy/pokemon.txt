@@ -1,0 +1,36 @@
+# Pokemon Crowd Control Effect Ideas
+
+Here are three ideas that could make Pokémon streams more fun by letting viewers help the player or make things a little harder.
+
+## 1. Quick Heal
+
+**Viewer Trigger:** A viewer types `!heal` in chat.
+
+**In-Game Result:** The player's current Pokémon gets fully healed, which could save them from losing a close battle.
+
+**Conditions & Cooldowns:**
+- Can only be used when the player has an active Pokémon.
+- Cannot be triggered on the title screen.
+- Cooldown: 60 seconds.
+
+## 2. Poison Prank
+
+**Viewer Trigger:** A viewer types `!poison` in chat.
+
+**In-Game Result:** The player's active Pokémon gets poisoned, making the next few turns a bit more difficult.
+
+**Conditions & Cooldowns:**
+- Can only be triggered during a battle.
+- Cannot be used if the Pokémon already has a status condition.
+- Cooldown: 90 seconds.
+
+## 3. Surprise Encounter
+
+**Viewer Trigger:** A viewer types `!wild` in chat.
+
+**In-Game Result:** A random wild Pokémon suddenly appears, catching the player off guard and possibly interrupting their exploration.
+
+**Conditions & Cooldowns:**
+- Can only be used in areas where wild Pokémon normally appear.
+- Cannot be triggered during an existing battle or while a menu is open.
+- Cooldown: 120 seconds.

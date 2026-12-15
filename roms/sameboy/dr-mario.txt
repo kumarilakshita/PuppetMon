@@ -1,0 +1,83 @@
+DR. MARIO - GAME BOY STREAM-EFFECT PROPOSAL
+Author: Pranay207
+Emulator: SameBoy
+Scope: Original Game Boy Dr. Mario, single-player mode only.
+Status: Text-only design proposal; no implementation or playtest is claimed.
+
+GAME BASIS
+Falling capsules can be moved and rotated. Matching four or more pieces
+clears them; the Game Boy version distinguishes pieces by shade. Its A
+button requests clockwise rotation. The effects below are new proposals,
+not features of the original game or currently working PuppetMon features.
+
+SHARED RULES
+- The host opts into each registered effect and can disable it immediately.
+- Accept triggers only during active single-player gameplay, with a falling
+  capsule. Reject menus, demonstrations, pause, clears, game over and link play.
+- A future game adapter must identify the supported game, active play and
+  capsule transitions reliably. Unsupported or uncertain state means reject.
+- Allow only one active effect per room. Reject overlapping requests rather
+  than building a delayed queue. Add a 5-second room recovery gap afterward.
+- The listed cooldown is per effect, per room, starting on successful
+  activation. A viewer also has a 20-second cooldown across all three effects.
+- Before activation, show the host a 2-second notice and recheck eligibility.
+  Rejected or cancelled requests do not consume cooldown or retry themselves.
+- Pause, reset, ROM unload, room exit or host cancellation ends the effect.
+  Durations use monotonic elapsed time; the hard timeout still works if the
+  emulator stops producing frames. Restoration must not depend on game input.
+- Show the effect name and remaining time outside the bottle. No flashing.
+- These are curated input/overlay actions. No viewer-supplied memory address,
+  code, ROM patch, save file, forced reset or permanent score modification.
+
+EFFECT 1: MIRRORED PRESCRIPTION
+Viewer trigger: Press the "Mirrored Prescription" button (!dr_mirror).
+In-game result: Exchange only the player's Left and Right inputs for the
+current falling capsule. Down, A, B, Start and Select keep their normal roles.
+Conditions & cooldown: End when that capsule locks, or after 8 seconds,
+whichever occurs first. Require Left and Right to be released before starting.
+On termination, release emulated directions, restore the normal mapping and
+reconcile held physical keys at the next input boundary. Restoration never
+waits for the player to release a key. Cooldown: 60 seconds.
+Acceptance examples: Physical Left moves right while active. A still rotates
+normally. The next capsule uses normal directions. Cancellation restores
+normal controls even when the capsule has not locked.
+
+EFFECT 2: MYSTERY NEXT DOSE
+Viewer trigger: Press the "Mystery Next Dose" button (!dr_mystery).
+In-game result: Cover just the next-capsule preview with a neutral "?" overlay
+for 8 seconds. The current capsule, bottle, score and controls stay visible.
+Conditions & cooldown: The host must have a calibrated preview rectangle for
+the supported Game Boy layout. Reject if it is unavailable; do not guess a
+screen position. Show the same overlay in the host view and viewer stream.
+Remove it immediately on expiry or cancellation. Cooldown: 45 seconds.
+Acceptance examples: The preview is hidden but the bottle is unobstructed.
+Resizing the player keeps the overlay aligned. Expiry removes the overlay
+without changing game pixels, capsule data or the next-capsule sequence.
+
+EFFECT 3: SPIN DOCTOR
+Viewer trigger: Press the "Spin Doctor" button (!dr_spin).
+In-game result: Request exactly one normal A-button clockwise rotation of the
+current falling capsule. The game retains its normal collision rules; this
+does not teleport a capsule, force an illegal position or repeat rotations.
+Conditions & cooldown: Require the player's A and B inputs to be released.
+At an eligible input boundary, send one ordinary A press-and-release edge.
+If the state changes before delivery, cancel rather than saving the input
+for a later capsule. A rotation blocked by the game's normal rules is an
+allowed no-op and is never retried. Cooldown: 30 seconds after input delivery.
+Acceptance examples: A legal request produces one rotation, not a held key.
+A wall-blocked rotation cannot clip through occupied cells. A trigger during
+a clear animation is rejected, with no surprise input on the next capsule.
+
+REVIEW NOTES
+The three effects change directional control, information visibility and
+capsule orientation respectively. They do not require invented RAM offsets.
+Before enabling them, implementation needs game-state detection, controller
+edge handling and preview calibration for a verified Game Boy game version.
+The acceptance examples above are proposed checks, not executed test results.
+No ROM binaries, saves, extracted artwork or SameBoy source edits are included.
+
+GAMEPLAY REFERENCES (checked 14 December 2026)
+Nintendo's Game Boy Dr. Mario description (capsules and matching shades):
+https://www.nintendo.com/us/whatsnew/happy-mar10-day-see-which-mustache-filled-game-boy-color-game-boy-games-were-added-for-nintendo-switch-online-members/
+Game Boy instruction booklet, transcribed; controller functions on pages 4-5:
+https://www.world-of-nintendo.com/manuals/game_boy/dr_mario.shtml

@@ -1,0 +1,35 @@
+Game: Pokémon Gold (Game Boy Color)
+
+Emulator: SameBoy
+
+1. Day-Night Time Flip
+
+- Viewer Trigger: Chat command !timeflip or Crowd Control button "Flip Clock" (100 coins)
+
+- In-Game Result: Toggles the in-game RTC clock by 12 hours, instantly shifting Morning/Day into Night (or Night into Day) on the next map transition or menu close, changing which wild Pokémon appear and affecting time-based evolutions and events.
+
+- Conditions & Cooldowns: Allowed only in the overworld when no dialogue box, battle, or cutscene is active. Disabled on the title screen and during naming/clock-setup screens. Cooldown: 3 minutes.
+
+2. Status Roulette
+
+- Viewer Trigger: Channel point redeem "Status Roulette" (150 points) or Crowd Control button "Curse Lead" (120 coins)
+
+- In-Game Result: Inflicts a random major status condition (Poison, Burn, Paralysis, or Sleep) onto the player's active lead Pokémon mid-fight.
+
+- Conditions & Cooldowns: Allowed only during an active battle (wild or trainer) when the player's active Pokémon has no existing status condition and is not fainted. Cooldown: 2 minutes.
+
+3. Miracle Second Wind
+
+- Viewer Trigger: Chat command !secondwind or Crowd Control button "Double HP" (200 coins)
+
+- In-Game Result: Doubles the current HP of the player's active Pokémon (capped at its Max HP), potentially saving a run from a wipe.
+
+- Conditions & Cooldowns: Allowed only during an active battle when the player's active Pokémon has at least 1 HP and is below 50% of its Max HP. Cannot be triggered on fainted Pokémon or outside battle. Cooldown: 4 minutes.
+
+4. Unskippable Wild Ambush
+
+- Viewer Trigger: Crowd Control button "Tall Grass Ambush" (100 coins)
+
+- In-Game Result: Forces an immediate wild Pokémon encounter drawn from the current route or cave's encounter table, bypassing any active Repel.
+
+- Conditions & Cooldowns: Allowed only in the overworld on routes, caves, or water tiles that have a valid wild encounter table, and not while in a town, building, menu, or active battle. Cooldown: 90 seconds.

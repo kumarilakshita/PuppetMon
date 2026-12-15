@@ -1,0 +1,22 @@
+Game: Castlevania: The Adventure (Game Boy)
+Emulator: SameBoy
+
+1. Whip Downgrade (Leather Strap Curse)
+- Viewer Trigger: Chat command `!downgrade` or "Rusty Whip" redemption
+- In-Game Result: Downgrades Christopher's whip by one tier (Fireball -> Chain -> Leather).
+- Conditions & Cooldowns: Active stage gameplay only when holding Chain or Fireball whip. 90s global cooldown; max 2 uses per stage.
+
+2. Sudden Bat Swarm Ambush
+- Viewer Trigger: Chat command `!bats` or "Summon Bats" button
+- In-Game Result: Spawns 2 Vampire Bats on the right edge that swoop toward Christopher's elevation.
+- Conditions & Cooldowns: Active horizontal stage sections only (not on ropes, title screen, or bosses). 60s global cooldown; max 2 uses per 5 min per viewer.
+
+3. Holy Heart Heal (Streamer Save)
+- Viewer Trigger: Bits/Cheer or "Belmont Blessing" button
+- In-Game Result: Restores 4 health bars immediately (up to max HP).
+- Conditions & Cooldowns: Active stage/boss gameplay when health is at or below 50% (6 bars). 3-minute global cooldown; max 2 uses per run.
+
+4. Stage Timer Panic (30-Second Drain)
+- Viewer Trigger: Chat command `!rush` or "Ticking Clock" redemption
+- In-Game Result: Subtracts 30 seconds from the stage timer immediately.
+- Conditions & Cooldowns: Active stage gameplay when timer is above 90 seconds. 2-minute global cooldown; max 1 use per stage.

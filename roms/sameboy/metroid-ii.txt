@@ -1,0 +1,36 @@
+﻿Game: Metroid II: Return of Samus (Game Boy / SameBoy)
+Author: Sanjai Gopal (@Sanjai-Gopal)
+Issue: #17
+
+============================================================
+CROWD CONTROL STREAM-EFFECT PROPOSALS
+============================================================
+
+1. Emergency Energy Refill (Mercy)
+- Viewer Trigger: Chat command `!energy-boost` or redeem "Chozo Blessing"
+- In-Game Result: Sets Samus's current energy to full for her active Energy Tanks (restoring up to 99 HP per tank) and plays a brief chime.
+- Conditions & Cooldowns:
+  * Only allowed during active gameplay (disabled on title screen, pause menu, and game-over screen).
+  * Global cooldown: 120 seconds. Cannot trigger if Samus is already at full health.
+
+2. Missile Drought (Chaos)
+- Viewer Trigger: Chat command `!drain-missiles` or redeem "Empty Clip"
+- In-Game Result: Halves Samus's current missile count (rounded down, leaving at least 2 missiles if she has any so soft-locks are avoided during Metroid fights).
+- Conditions & Cooldowns:
+  * Only allowed during active gameplay when Samus has > 4 missiles.
+  * Global cooldown: 180 seconds. Disabled during Omega/Queen Metroid boss rooms to prevent unwinnable states.
+
+3. Morph Ball Trap (Chaos)
+- Viewer Trigger: Chat command `!force-morph` or redeem "Roll Out"
+- In-Game Result: Forces Samus into Morph Ball state (or locks out standing up for 5 seconds) while in open corridors, forcing the streamer to dodge enemies in ball form.
+- Conditions & Cooldowns:
+  * Only allowed during active gameplay when Samus is grounded and not climbing/hanging or inside a save station.
+  * Global cooldown: 90 seconds.
+
+4. Low-Gravity Moonwalk (Chaos/Fun)
+- Viewer Trigger: Chat command `!low-grav` or redeem "SR388 Float"
+- In-Game Result: Temporarily reduces downward vertical velocity / gravity scaling for 12 seconds, making every jump floaty and altering platforming timing.
+- Conditions & Cooldowns:
+  * Only allowed during active gameplay (disabled on menus and transitions).
+  * Global cooldown: 150 seconds; cannot stack with itself.
+

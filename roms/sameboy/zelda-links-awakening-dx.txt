@@ -1,0 +1,113 @@
+Game: The Legend of Zelda: Link's Awakening DX (Game Boy Color)
+Emulator: SameBoy (sameboy-wasm)
+Author: Pravin G (@PRAVIN-952006)
+Format: Text-only Crowd Control Stream-Effect Proposal
+
+========================================================================
+EFFECT 1: Cucco Swarm Ambush
+========================================================================
+Viewer Trigger:
+  - Crowd Control overlay button: "Unleash Cuccos"
+  - Chat command: !cucco
+
+In-Game Result:
+  - Triggers an angry, invulnerable Cucco swarm that dives across the
+    current screen toward Link for 12 seconds, forcing the streamer to
+    dodge mid-exploration or mid-combat until the timer expires.
+  - Displays a brief stream HUD banner ("Chat angered the Cuccos!").
+
+Conditions & Cooldowns:
+  - Allowed only during active overworld gameplay (outdoors).
+  - Blocked on the title screen, file select, pause/inventory menus,
+    indoor rooms, dungeons, boss rooms, screen transitions, and
+    cutscenes.
+  - Global cooldown: 180 seconds.
+  - Per-viewer cooldown: 300 seconds.
+  - Non-stackable (cannot trigger while another enemy-spawn effect is
+    active).
+
+========================================================================
+EFFECT 2: Mirror Compass (Inverted D-Pad)
+========================================================================
+Viewer Trigger:
+  - Crowd Control overlay button: "Invert Controls"
+  - Chat command: !mirror
+
+In-Game Result:
+  - Reverses Link's directional D-Pad inputs (Up <-> Down, Left <-> Right)
+    at the emulator input boundary for 10 seconds, turning routine jumps
+    and dungeon rooms into instant slapstick chaos.
+  - Shows a pulsing countdown indicator on the stream overlay so both
+    streamer and chat can track the remaining duration.
+
+Conditions & Cooldowns:
+  - Allowed only during active gameplay (overworld and dungeons).
+  - Blocked on the title screen, file select, dialogue boxes, pause/map
+    menus, mini-games, and cutscenes.
+  - Global cooldown: 120 seconds.
+  - Per-viewer cooldown: 240 seconds.
+  - Mutually exclusive with any other input-remapping or movement-lock
+    effect.
+
+========================================================================
+EFFECT 3: Shopkeeper's Tax (Rupee Drain)
+========================================================================
+Viewer Trigger:
+  - Crowd Control overlay button: "Rupee Tax"
+  - Chat command: !tax
+
+In-Game Result:
+  - Deducts 25% of Link's current Rupees (minimum 5, capped at 100
+    Rupees per trigger) at the next safe frame boundary and plays the
+    in-game Rupee-spend sound effect, threatening big-ticket purchases
+    like the Bow or Shovel.
+
+Conditions & Cooldowns:
+  - Allowed only during active gameplay when Link holds at least 20
+    Rupees.
+  - Blocked on the title screen, file select, during active shop
+    checkout sequences, during cutscenes, or when Link has fewer than
+    20 Rupees.
+  - Global cooldown: 150 seconds.
+  - Per-viewer cooldown: 300 seconds.
+
+========================================================================
+EFFECT 4: Guardian Fairy Blessing (Run Saver)
+========================================================================
+Viewer Trigger:
+  - Crowd Control overlay button: "Send Fairy"
+  - Chat command: !fairy
+
+In-Game Result:
+  - Restores 3 full Heart Containers (capped at Link's current max HP)
+    and grants 4 seconds of temporary invulnerability frames with a
+    healing chime, letting viewers miraculously rescue a streamer on
+    their last half-heart during a boss fight.
+
+Conditions & Cooldowns:
+  - Allowed only during active overworld or dungeon gameplay (including
+    boss rooms) when Link is alive and below 50% of max HP.
+  - Blocked on the title screen, game-over screen, cutscenes, room
+    transitions, or when Link is at or above 50% HP.
+  - Global cooldown: 240 seconds.
+  - Per-viewer cooldown: 420 seconds.
+
+========================================================================
+EFFECT 5: Wind Fish Gale (Turbo Boots)
+========================================================================
+Viewer Trigger:
+  - Crowd Control overlay button: "Turbo Gale"
+  - Chat command: !gale
+
+In-Game Result:
+  - Doubles Link's movement speed for 8 seconds with constant dash-like
+    momentum—helpful for sprinting past hazards, or hilariously deadly
+    in dungeons packed with bottomless pits and spike traps.
+
+Conditions & Cooldowns:
+  - Allowed only during active overworld or dungeon movement.
+  - Blocked on the title screen, pause/inventory menus, dialogue boxes,
+    screen transitions, swimming/diving states, and cutscenes.
+  - Global cooldown: 90 seconds.
+  - Per-viewer cooldown: 180 seconds.
+  - Non-stackable (cannot refresh or stack while already active).

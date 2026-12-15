@@ -1,0 +1,17 @@
+Emulator: SameBoy
+Game: Donkey Kong Land (Game Boy)
+
+Effect 1: Banana Rush
+- Viewer Trigger: Chat command `!bananarush` or 200 channel points
+- In-Game Result: Spawns a burst of collectible bananas around the player and briefly boosts movement momentum.
+- Conditions & Cooldown: Allowed only during active platforming stages (not on title screen, world map, or pause menu); 90-second cooldown.
+
+Effect 2: Heavy Barrel Drop
+- Viewer Trigger: Chat command `!barrel` or 300 channel points
+- In-Game Result: Drops an active barrel just ahead of the player's current position, forcing an immediate jump or roll.
+- Conditions & Cooldown: Allowed only in active gameplay when not invulnerable or transitioning levels; 60-second cooldown.
+
+Effect 3: Foggy Kong
+- Viewer Trigger: Chat command `!fog` or 400 channel points
+- In-Game Result: Dims peripheral visibility around the active character for 15 seconds while keeping nearby terrain readable.
+- Conditions & Cooldown: Allowed only during active stage play; 180-second cooldown and cannot stack with an active fog timer.
